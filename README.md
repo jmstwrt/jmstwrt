@@ -18,4 +18,6 @@ I am a PhD researcher (civil/structural engineering) at the University of Arkans
 * [Monte Carlo Simulation: How long does a game of "war" take?](https://github.com/jmstwrt/monte_carlo_modeling): A simple Python-based Monte Carlo script I built wondering why my card game was taking forever. Ultimately, it showed how injecting real-world entropy (unmodeled human behavior) into an overly idealized deterministic model yielded much more accurate results.
 
 ## Research and Technical Notes
-*
+* **[Smoothed Particle Hydrodynamics: Theoretical Foundations, Established Research, and Future Frontiers](./docs/papers/SPH_Paper.pdf)** *(Fall 2026)*
+  * Technical Primer literature review examining smoothed particle hydrodynamics (a meshfree, Lagrangian modeling approach), including kernel smoothing approximations, boundary condition treatments, and computational challenges inherent to the method. *© 2026 James Stewart.*
+ 

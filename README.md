@@ -19,5 +19,5 @@ I am a PhD researcher (civil/structural engineering) at the University of Arkans
 
 ## Research and Technical Notes
 * **[Smoothed Particle Hydrodynamics: Theoretical Foundations, Established Research, and Future Frontiers](./docs/papers/SPH_Paper.pdf)** *(Fall 2026)*
-  * Technical Primer literature review examining smoothed particle hydrodynamics (a meshfree, Lagrangian modeling approach), including kernel smoothing approximations, boundary condition treatments, and computational challenges inherent to the method. *© 2026 James Stewart.*
+  * Technical primer and literature review examining smoothed particle hydrodynamics (a meshfree, Lagrangian modeling approach), including kernel smoothing approximations, boundary condition treatments, and computational challenges inherent to the method. *© 2026 James Stewart.*
  
